@@ -36,9 +36,18 @@ jobs:
       - name: Set up Android SDK
         uses: android-actions/setup-android@v4
 
-      - name: Install Android dependencies
-        working-directory: GoalZone/android
-        run: npm install
+     - name: Install Android dependencies
+  working-directory: GoalZone/android
+  run: npm install
+
+- name: Install TypeScript
+  working-directory: GoalZone/android
+  run: npm install --save-dev typescript
+
+- name: Generate Android project
+  working-directory: GoalZone/android
+  run: npx cap add android 
+        
 
       - name: Generate Android project
         working-directory: GoalZone/android
