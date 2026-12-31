@@ -19,7 +19,7 @@ jobs:
 
       - name: Extract GoalZone project
         run: |
-          unzip -q goalzone_phase25_final_release_v1.zip -d .
+          unzip -q "goalzone_phase25_final_release_v1(1).zip" -d .
           test -f GoalZone/android/capacitor.config.ts
 
       - name: Set up Node.js
